@@ -13,10 +13,13 @@ public class DrinkOrderPanel extends JPanel {
     private JLabel sugarLabel;
 
     private final DrinkItem[] drinks = {
-            new TeaDrink("Matcha Mousse Latte", 10.50, "Taiwan Tea", "Creamy milk tea with warm brown sugar."),
+            new TeaDrink("Brown Sugar Milk Tea", 10.50, "Taiwan Tea", "Creamy milk tea with warm brown sugar."),
             new TeaDrink("Matcha Latte", 11.50, "Uji Matcha", "Smooth green tea blended with fresh milk."),
+            new TeaDrink("Matcha Mousse Latte", 12.00, "Uji Matcha",
+                    "Smooth green tea blended with latte and whipped milk on top."),
             new CoffeeDrink("Caramel Macchiato", 12.00, "Medium Roast", "Rich espresso with milk and caramel drizzle."),
-            new CoffeeDrink("Iced Americano", 8.50, "Dark Roast", "Bold black coffee over ice.")
+            new CoffeeDrink("Iced Americano", 8.50, "Dark Roast", "Bold black coffee over ice."),
+            new CoffeeDrink("Iced Spanish Latte", 9.50, "Boss Bean", "Cold brewed latte with milk.")
     };
 
     public DrinkOrderPanel(DrinkKioskApp app, OrderManager order) {
