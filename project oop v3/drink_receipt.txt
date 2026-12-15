@@ -1,0 +1,24 @@
+=== DRINK RECEIPT ===
+Customer: a
+Drink: Iced Americano (Large)
+Quantity: 1 | Sugar: 50%
+After Disc: RM 12.00 | Tax (6%): RM 0.72 | Grand Total: RM 12.72
+--------------------------------------------------
+=== DRINK RECEIPT ===
+Customer: b
+Drink: Caramel Macchiato (Regular)
+Quantity: 2 | Sugar: 50%
+After Disc: RM 21.60 | Tax (6%): RM 1.30 | Grand Total: RM 22.90
+--------------------------------------------------
+=== DRINK RECEIPT ===
+Customer: c
+Drink: Matcha Latte (Large)
+Quantity: 1 | Sugar: 100%
+After Disc: RM 18.00 | Tax (6%): RM 1.08 | Grand Total: RM 19.08
+--------------------------------------------------
+=== DRINK RECEIPT ===
+Customer: aida
+Drink: Brown Sugar Milk Tea (Regular)
+Quantity: 1 | Sugar: 100%
+After Disc: RM 13.50 | Tax (6%): RM 0.81 | Grand Total: RM 14.31
+--------------------------------------------------
