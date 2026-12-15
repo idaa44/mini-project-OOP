@@ -33,7 +33,7 @@ public class DrinkOrderPanel extends JPanel {
         JPanel center = new JPanel();
         center.setLayout(new BoxLayout(center, BoxLayout.Y_AXIS));
 
-        // 1. Minuman & Saiz
+        // 1. Minuman & Saiz uyiyujtu7
         JPanel drinkSizePanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
         drinkSizePanel.setBorder(BorderFactory.createTitledBorder("Drink & Cup Size"));
         drinkBox = new JComboBox<>(drinks);
