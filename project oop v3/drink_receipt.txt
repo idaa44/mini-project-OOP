@@ -22,3 +22,9 @@ Drink: Brown Sugar Milk Tea (Regular)
 Quantity: 1 | Sugar: 100%
 After Disc: RM 13.50 | Tax (6%): RM 0.81 | Grand Total: RM 14.31
 --------------------------------------------------
+=== DRINK RECEIPT ===
+Customer: akmar
+Drink: Brown Sugar Milk Tea (Large)
+Quantity: 1 | Sugar: 50%
+After Disc: RM 16.50 | Tax (6%): RM 0.99 | Grand Total: RM 17.49
+--------------------------------------------------
