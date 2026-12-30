@@ -24,7 +24,7 @@ public class DrinkOrderPanel extends JPanel {
     };
 
     public DrinkOrderPanel(DrinkKioskApp app, OrderManager order) {
-        // Tema warna Krim & Coklat Kopi (sama dengan SummaryReceiptPanel)
+        // Cream & Brown Theme (same as SummaryReceiptPanel)
         Color bgCream = new Color(250, 243, 232);
         Color panelLight = new Color(255, 250, 242);
         Color brownText = new Color(92, 58, 33);
@@ -44,7 +44,7 @@ public class DrinkOrderPanel extends JPanel {
         center.setLayout(new BoxLayout(center, BoxLayout.Y_AXIS));
         center.setBackground(bgCream);
 
-        // 1. Minuman & Saiz
+        // Drink & Size Panel
         JPanel drinkSizePanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
         drinkSizePanel.setBackground(panelLight);
         drinkSizePanel.setBorder(createThemedBorder("Drink & Cup Size", borderColor, brownText));
@@ -69,7 +69,7 @@ public class DrinkOrderPanel extends JPanel {
         drinkSizePanel.add(largeBtn);
         center.add(drinkSizePanel);
 
-        // 2. Penerangan Minuman (Mouse Event)
+        // Drink description Text Area
         descArea = new JTextArea(3, 35);
         descArea.setEditable(false);
         descArea.setLineWrap(true);
@@ -93,7 +93,7 @@ public class DrinkOrderPanel extends JPanel {
         descPanel.add(new JScrollPane(descArea), BorderLayout.CENTER);
         center.add(descPanel);
 
-        // 3. Kuantiti & Gula
+        // Quantity & Sugar Level
         JPanel qtySugarPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
         qtySugarPanel.setBackground(panelLight);
         qtySugarPanel.setBorder(createThemedBorder("Quantity & Sugar Level", borderColor, brownText));
@@ -120,7 +120,7 @@ public class DrinkOrderPanel extends JPanel {
         qtySugarPanel.add(sugarLabel);
         center.add(qtySugarPanel);
 
-        // 4. Toppings
+        // Toppings & Add-on Choices
         JPanel topPanel = new JPanel(new GridLayout(2, 2, 8, 4));
         topPanel.setBackground(panelLight);
         topPanel.setBorder(createThemedBorder("Toppings & Add-ons", borderColor, brownText));
