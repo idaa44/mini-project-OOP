@@ -35,3 +35,9 @@ Quantity: 1 | Sugar: 50%
 After Disc: RM 16.50 | Tax (6%): RM 0.99 | Grand Total: RM 17.49
 >>>>>>> 975cf1bd60242e7b46be45b145ef33832e228f13
 --------------------------------------------------
+=== DRINK RECEIPT ===
+Customer: farihah
+Drink: Matcha Mousse Latte (Large)
+Quantity: 1 | Sugar: 75%
+After Disc: RM 13.95 | Tax (6%): RM 0.84 | Grand Total: RM 14.79
+--------------------------------------------------
