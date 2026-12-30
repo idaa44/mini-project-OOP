@@ -46,7 +46,7 @@ public class DrinkKioskApp extends JFrame {
     private JMenuBar buildMenuBar() {
         JMenuBar bar = new JMenuBar();
 
-        // 1. File (2 submenu)
+        // 1. File (2 submenus)
         JMenu fileMenu = new JMenu("File");
         JMenuItem newOrderItem = new JMenuItem("New Order");
         JMenuItem saveTxtItem = new JMenuItem("Save Receipt (.txt)");
@@ -62,7 +62,7 @@ public class DrinkKioskApp extends JFrame {
         fileMenu.add(newOrderItem);
         fileMenu.add(saveTxtItem);
 
-        // 2. Records (2 submenu)
+        // 2. Records (2 submenus)
         JMenu recMenu = new JMenu("Records");
         JMenuItem viewCsvItem = new JMenuItem("View drink_orders.csv");
         JMenuItem clearCsvItem = new JMenuItem("Clear drink_orders.csv");
@@ -75,7 +75,7 @@ public class DrinkKioskApp extends JFrame {
         recMenu.add(viewCsvItem);
         recMenu.add(clearCsvItem);
 
-        // 3. Promo (2 submenu)
+        // 3. Promo (2 submenus)
         JMenu promoMenu = new JMenu("Promo");
         JMenuItem applyTea10Item = new JMenuItem("Apply TEA10 (10% Off)");
         JMenuItem resetPromoItem = new JMenuItem("Reset Promo");
@@ -84,11 +84,11 @@ public class DrinkKioskApp extends JFrame {
             summaryPanel.applyPromo();
             showPage("SUMMARY");
         });
-        resetPromoItem.addActionListener(e -> summaryPanel.resetPanel());
+        resetPromoItem.addActionListener(e -> summaryPanel.resetPromo());
         promoMenu.add(applyTea10Item);
         promoMenu.add(resetPromoItem);
 
-        // 4. Help (2 submenu)
+        // 4. Help (2 submenus)
         JMenu helpMenu = new JMenu("Help");
         JMenuItem pricesItem = new JMenuItem("Sizes & Tax Info");
         JMenuItem aboutItem = new JMenuItem("About Kiosk");

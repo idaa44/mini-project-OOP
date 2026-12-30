@@ -154,6 +154,12 @@ public class SummaryReceiptPanel extends JPanel {
         refreshTable();
     }
 
+    public void resetPromo() {
+        discountRate = 0.0;
+        promoField.setText("");
+        refreshTable();
+    }
+
     public void refreshTable() {
         model.setRowCount(0);
         double unitDrink = order.drinkPrice + order.sizeExtra;
