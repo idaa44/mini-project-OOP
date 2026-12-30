@@ -33,7 +33,7 @@ public class DrinkOrderPanel extends JPanel {
         JPanel center = new JPanel();
         center.setLayout(new BoxLayout(center, BoxLayout.Y_AXIS));
 
-        // 1. Minuman & Saiz
+        // Drink & Size Panel
         JPanel drinkSizePanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
         drinkSizePanel.setBorder(BorderFactory.createTitledBorder("Drink & Cup Size"));
         drinkBox = new JComboBox<>(drinks);
@@ -50,7 +50,7 @@ public class DrinkOrderPanel extends JPanel {
         drinkSizePanel.add(largeBtn);
         center.add(drinkSizePanel);
 
-        // 2. Penerangan Minuman (Mouse Event)
+        // Drink description Text Area
         descArea = new JTextArea(3, 35);
         descArea.setEditable(false);
         descArea.setLineWrap(true);
@@ -70,7 +70,7 @@ public class DrinkOrderPanel extends JPanel {
         descPanel.add(new JScrollPane(descArea), BorderLayout.CENTER);
         center.add(descPanel);
 
-        // 3. Kuantiti & Gula
+        // Quantity and Sugar level
         JPanel qtySugarPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
         qtySugarPanel.setBorder(BorderFactory.createTitledBorder("Quantity & Sugar Level"));
         qtySpinner = new JSpinner(new SpinnerNumberModel(1, 1, 10, 1));
@@ -88,7 +88,7 @@ public class DrinkOrderPanel extends JPanel {
         qtySugarPanel.add(sugarLabel);
         center.add(qtySugarPanel);
 
-        // 4. Toppings
+        // Toppings & Add-on Choices
         JPanel topPanel = new JPanel(new GridLayout(2, 2, 8, 4));
         topPanel.setBorder(BorderFactory.createTitledBorder("Toppings & Add-ons"));
         bobaCb = new JCheckBox("Black Boba (+RM1.50)");
