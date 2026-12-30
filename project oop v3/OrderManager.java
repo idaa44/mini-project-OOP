@@ -32,6 +32,7 @@ public class OrderManager {
         customerName = "";
     }
 
+    //save order to CSV file
     public void saveOrder(String name, double total) {
         this.customerName = name;
         String cleanName = name.replace(",", " ");
@@ -41,6 +42,7 @@ public class OrderManager {
 
         orderHistory.add(row);
 
+        //store in list (dissapear after program closes)
         try (BufferedWriter bw = new BufferedWriter(new FileWriter(csvFile, true))) {
             bw.write(row);
             bw.newLine();
