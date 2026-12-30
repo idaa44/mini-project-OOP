@@ -95,7 +95,7 @@ public class DrinkKioskApp extends JFrame {
         pricesItem.addActionListener(e -> JOptionPane.showMessageDialog(this,
                 "Large cup: +RM2.00 | Toppings: RM1.50 - RM3.00 | Tax: 6%"));
         aboutItem.addActionListener(e -> JOptionPane.showMessageDialog(this,
-                "Bubble Tea & Coffee Kiosk - Java Swing OOP Project"));
+                "Bubble Tea & Coffee Kiosk - Contact us for more info.\n Kiosk Manager - 0123456789"));
         helpMenu.add(pricesItem);
         helpMenu.add(aboutItem);
 
