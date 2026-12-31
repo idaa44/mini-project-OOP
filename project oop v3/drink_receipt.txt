@@ -38,3 +38,9 @@ Drink: Brown Sugar Milk Tea (Regular)
 Quantity: 1 | Sugar: 50%
 After Disc: RM 10.50 | Tax (6%): RM 0.63 | Grand Total: RM 11.13
 --------------------------------------------------
+=== DRINK RECEIPT ===
+Customer: INAS
+Drink: Brown Sugar Milk Tea (Regular)
+Quantity: 1 | Sugar: 50%
+After Disc: RM 9.45 | Tax (6%): RM 0.57 | Grand Total: RM 10.02
+--------------------------------------------------
